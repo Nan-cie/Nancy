@@ -1,0 +1,80 @@
+header{
+    background-color: lavenderblush;
+    text-align: center;
+    padding: 10px;
+
+}
+footer{
+    background-color: aliceblue;
+    text-align: center;
+    padding: 10px;
+}
+nav{
+    overflow: hidden;
+    background-color: GREY;
+}
+nav a{
+    float: left;
+    display: block;
+    color: lavender;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+/*changes color of the text before clicking*/
+nav a:hover{
+background-color: lightcyan;
+color: midnightblue;
+}*/
+formatting hero section
+.hero{
+    min-height: 100vh;
+        background:url("IMG_1093.JPG");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+.hero-content{
+    max-width: 800px;
+    color: aliceblue;
+}
+.hero h2{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.hero h3{
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: rgb(16, 5, 75);
+}
+.hero p{
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: rgb(16, 5, 75);
+
+}
+.hero-buttons{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+p,li,form{
+    color: rgb(16, 5, 75);
+}
+h4{
+    font-style: italic;
+}
+h2,h4{
+    color: rgb(48, 48, 180);
+}
+form{
+    margin: 40px;
+}
